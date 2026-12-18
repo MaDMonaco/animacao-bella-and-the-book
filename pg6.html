@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+        <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        .HERO {
+            background-image: url('../IMG/BG.png');
+            width: 100%;
+            height: 100vh;
+            background-position: top left;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-size: cover;
+            align-content: center;
+            align-items: center;
+            text-align: center; 
+        }
+
+        .CONTENT {
+            width: 35%;
+            height: 50vh;
+            text-align: center;
+            align-items: center;
+            align-content: center;
+            display: block;
+            margin-left: 10%;
+        }
+
+        .TEXTO {
+            width: 100%;
+            margin: auto;
+            text-align: center;
+            display: block;
+        }
+
+        .TEXTO h1{
+            font-family: "Great Vibes", cursive;
+            color: rgb(48, 19, 6);
+            font-weight: 500;
+            font-size: 150%;
+            width: 80%;
+            margin: auto;
+        }
+
+        .TEXTO h3{
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: 400;
+            color: rgb(48, 19, 6);
+        }
+
+        .TEXTO button{
+            background-color: brown;
+            border-radius: 10%;
+            border-width: 0;
+            padding: 1%;
+            margin: auto;
+            margin-top: 5%;
+        }
+
+        .TEXTO  button a{
+            color: bisque;
+            text-decoration: none;
+            font-size: large;
+        }
+
+        .TEXTO input{
+            background-color: bisque;
+            border-width: 0;
+            color: rgb(48, 19, 6);
+        }
+
+        .TEXTO input ::placeholder{
+            color: rgb(48, 19, 6);
+        }
+
+        .TEXTO button{
+            color: bisque;
+        }
+
+        .FACE {
+            animation: BLINK 1.5s ease-in infinite;
+            width: 100%;
+            height: 20vh;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-size: contain;
+        }
+
+        @keyframes BLINK {
+            0%{
+                background-image: url('../IMG/BOOK\ =I.png');
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: contain;
+            }
+            25%{
+                background-image: url('../IMG/BOOK\ iI.png');
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: contain;
+            }
+            50%{
+                background-image: url('../IMG/BOOK\ I.png');
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: contain;
+            }
+            75%{
+                background-image: url('../IMG/BOOK\ iI.png');
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: contain;
+            }
+            100%{
+                background-image: url('../IMG/BOOK\ =I.png');
+                background-position: center;
+                background-repeat: no-repeat;
+                background-size: contain;
+            }
+        }
+
+        @media(max-width: 780px){
+            .CONTENT{
+                margin-left: 25%;
+                width: 40%;
+            }
+        }
+    </style>
+    <title>6</title>
+</head>
+<body>
+    <div class="HERO">
+        <div class="CONTENT">
+            <div class="FACE"></div>
+            <div class="TEXTO">
+                <h1>Agora é sua vez!!</h1>
+                <h3>Me conte o que você pensou!! Fale ou digite abaixo:</h3>
+                <form method="post">
+                    <input type="text" placeholder="Digite uma pergunta" name="mensagem">
+                    <button type="submit">Enviar</button>
+                </form>
+                <button><a href="pg7.html">→</a></button>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
